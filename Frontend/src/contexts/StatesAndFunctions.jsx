@@ -1,10 +1,17 @@
+/* eslint-disable react-refresh/only-export-components */
 import { createContext, useContext, useState } from "react";
 
 const StatesAndFunctionsContext = createContext(null);
 
 export function StatesAndFunctionsProvider({ children }) {
-  const [mode, setMode] = useState("lightMode");
-  const value = { mode, setMode };
+  // Mode states for home-screen
+  const [mode, setMode] = useState("Light");
+  // toggle mode function
+  const toggleMode = () => {
+    setMode((prev) => (prev === "Light" ? "Dark" : "Light"));
+  };
+  const value = { mode, setMode, toggleMode };
+
   return (
     <StatesAndFunctionsContext.Provider value={value}>
       {children}
