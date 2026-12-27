@@ -6,4 +6,5 @@
   --color-custom-grey-950: hsl(200, 15%, 8%);
   --color-custom-grey-400: hsl(0, 0%, 50%);
   --color-custom-grey-50: hsl(0, 0%, 99%);
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
 }
