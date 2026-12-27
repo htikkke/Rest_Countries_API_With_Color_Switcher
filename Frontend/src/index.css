@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@theme {
+  --color-custom-blue-900: hsl(209, 23%, 22%);
+  --color-custom-blue-950: hsl(207, 26%, 17%);
+  --color-custom-grey-950: hsl(200, 15%, 8%);
+  --color-custom-grey-400: hsl(0, 0%, 50%);
+  --color-custom-grey-50: hsl(0, 0%, 99%);
+}
