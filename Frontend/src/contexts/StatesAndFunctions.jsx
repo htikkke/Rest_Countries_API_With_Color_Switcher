@@ -8,11 +8,21 @@ export function StatesAndFunctionsProvider({ children }) {
   const [mode, setMode] = useState("Light");
   // Search Item
   const [searchItem, setSearchItem] = useState("");
+  // filter Region
+  const [selectedRegion, setSelectedRegion] = useState("All");
   // toggle mode function
   const toggleMode = () => {
     setMode((prev) => (prev === "Light" ? "Dark" : "Light"));
   };
-  const value = { mode, setMode, toggleMode };
+  const value = {
+    mode,
+    setMode,
+    toggleMode,
+    searchItem,
+    setSearchItem,
+    selectedRegion,
+    setSelectedRegion,
+  };
 
   return (
     <StatesAndFunctionsContext.Provider value={value}>
