@@ -5,7 +5,11 @@ export default function Navbar() {
   const { mode, toggleMode } = useStatesAndFunctions();
   return (
     <header
-      className={`h-20 ${mode === "Light" ? "bg-white" : "bg-custom-grey-950"} shadow-md font-sans transition-all`}
+      className={`relative z-10 h-20 ${
+        mode === "Light"
+          ? "bg-white text-slate-900 shadow-md shadow-black/10"
+          : "bg-custom-blue-900 text-white"
+      } font-sans transition-all`}
     >
       <div className="h-full max-w-7xl mx-auto px-4 sm:px-8 flex items-center justify-between">
         <h1
