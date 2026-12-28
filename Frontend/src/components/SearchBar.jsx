@@ -1,7 +1,7 @@
 import { useStatesAndFunctions } from "../contexts/StatesAndFunctions";
 
 export default function SearchBar() {
-  const { mode } = useStatesAndFunctions();
+  const { mode, setSearchItem, searchItem } = useStatesAndFunctions();
 
   return (
     <div className="relative w-full max-w-md font-sans">
@@ -24,6 +24,8 @@ export default function SearchBar() {
 
       <input
         type="text"
+        value={searchItem}
+        onChange={(e) => setSearchItem(e.target.value)}
         placeholder="Search for a country..."
         aria-label="Search for a country"
         className={`w-full h-14 pl-16 pr-6 rounded-md text-sm transition-colors focus:outline-none focus:ring-2 ${

@@ -6,6 +6,8 @@ const StatesAndFunctionsContext = createContext(null);
 export function StatesAndFunctionsProvider({ children }) {
   // Mode states for home-screen
   const [mode, setMode] = useState("Light");
+  // Search Item
+  const [searchItem, setSearchItem] = useState("");
   // toggle mode function
   const toggleMode = () => {
     setMode((prev) => (prev === "Light" ? "Dark" : "Light"));
