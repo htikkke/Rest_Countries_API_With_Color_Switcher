@@ -1,5 +1,6 @@
 import { useStatesAndFunctions } from "../contexts/StatesAndFunctions";
 import SearchBar from "../components/SearchBar";
+import FilterBar from "../components/FilterBar";
 
 export default function HomePage() {
   const { mode } = useStatesAndFunctions();
@@ -12,6 +13,7 @@ export default function HomePage() {
       {/* Search bar and filter section */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
         <SearchBar />
+        <FilterBar />
       </div>
     </section>
   );
