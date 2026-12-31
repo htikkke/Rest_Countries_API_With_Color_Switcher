@@ -10,6 +10,7 @@ export function StatesAndFunctionsProvider({ children }) {
   const [searchItem, setSearchItem] = useState("");
   // filter Region
   const [selectedRegion, setSelectedRegion] = useState("All");
+  const [isFilterOpen, setIsFilterOpen] = useState(false);
   // toggle mode function
   const toggleMode = () => {
     setMode((prev) => (prev === "Light" ? "Dark" : "Light"));
@@ -22,6 +23,8 @@ export function StatesAndFunctionsProvider({ children }) {
     setSearchItem,
     selectedRegion,
     setSelectedRegion,
+    isFilterOpen,
+    setIsFilterOpen
   };
 
   return (
