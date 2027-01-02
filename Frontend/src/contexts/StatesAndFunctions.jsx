@@ -6,11 +6,17 @@ const StatesAndFunctionsContext = createContext(null);
 export function StatesAndFunctionsProvider({ children }) {
   // Mode states for home-screen
   const [mode, setMode] = useState("Light");
-  // Search Item
+  // Search Item state
   const [searchItem, setSearchItem] = useState("");
-  // filter Region
+  // filter Region states and functions
   const [selectedRegion, setSelectedRegion] = useState("All");
   const [isFilterOpen, setIsFilterOpen] = useState(false);
+
+  const handleSelectRegion = (region) => {
+    setSelectedRegion(region);
+    setIsFilterOpen(false);
+  };
+
   // toggle mode function
   const toggleMode = () => {
     setMode((prev) => (prev === "Light" ? "Dark" : "Light"));
@@ -24,7 +30,8 @@ export function StatesAndFunctionsProvider({ children }) {
     selectedRegion,
     setSelectedRegion,
     isFilterOpen,
-    setIsFilterOpen
+    setIsFilterOpen,
+    handleSelectRegion,
   };
 
   return (
